@@ -32,8 +32,11 @@ using Jenkins.
 - Service Type: NodePort
 - Container Port: 8081
 
-## Application API
-GET /employees
+## REST API
+GET 
+PUT
+POST
+DELETE
 
 ## Result
 Successfully automated application deployment through Jenkins
