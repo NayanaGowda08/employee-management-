@@ -33,10 +33,10 @@ using Jenkins.
 - Container Port: 8081
 
 ## REST API
-GET 
-PUT
-POST
-DELETE
+- GET 
+- PUT
+- POST
+- DELETE
 
 ## Result
 Successfully automated application deployment through Jenkins
